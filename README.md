@@ -84,3 +84,29 @@ Met TheKlaverGarden wil ik een persoonlijke en interactieve Digital Garden maken
 Door de websites uit opdracht 1 te analyseren, heb ik geleerd dat **interactie, toegankelijkheid en responsive design** belangrijk zijn. Deze onderdelen wil ik meenemen in mijn eigen ontwerp.
 
 Mijn grootste uitdaging wordt om de feestelijke sfeer met HTML en CSS tot leven te brengen, zonder dat de website onduidelijk of lastig te gebruiken wordt.
+
+Opdracht 3
+
+## Opdracht 4 – Presenteren
+
+**Essentie gepresenteerde onderwerp**
+de donkere vibe met opvallende lichtpunten, feest, energiek.
+
+**aanvulling**: Ik weet al een beetje wat ik wil, Vroeg het onderwerp vastgesteld dus kan snel aan de slag
+
+**Karacter, uitstraling, gevoel dat bij het onderwerp past:**
+feest, handen in de lucht, alchoholist, vrij, dans, vibe, meezingers, druk doen.
+
+**inspiratie afbeeldingen:**
+Het zijn 5 onderderwerpen met allemaal 10 fotos. de inspiratie die ik hier uithaal zijn elementen/onderwerpen die ik in mijn website kan toepassen
+
+Een stip op de horizon​
+**Wat zou je willen vertellen over het onderwerp aan een ander?** en hoe zou je dat voor je kunnen zien? middels welke beeld, tekst, animatie, inhoudelijke content? (bijv. Ik wil voornamelijk afbeeldingen tonen, als een soort Pinterest, of ik wil muziek fragmenten laten horen, of ik gebruik korte teksten met eigen foto's). ​
+
+**Vul deze zin aan:**
+Ik wil mijn Digital Garden laten gaan over **DJ'en**.
+en wil dat laten zien door de **donkere vibe met opvallende lichtpunten, feest, energiek**. aan content te tonen.
+Ik begin met een stukje eigen content over **Mijn ervaring als DJ en wat ik leuk vind aan dit onderwerp**.… . ​
+Als het begin is gemaakt kan ik mijn Garden verder uitbreiden door **Mijn grootste inspiratie, eigen stijl, eigen beeldmateriaal, Favorieten DJ feesten,**
+
+## Sfeerwoord: **euforisch**
