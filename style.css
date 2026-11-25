@@ -1,0 +1,79 @@
+:root {
+  --achtergrond: #111111;
+  --tekst: #ffffff;
+  --roze: #ff4fc3;
+  --blauw: #55dfff;
+  --groen: #b7ff54;
+}
+
+body {
+  margin: 0;
+  background-color: var(--achtergrond);
+  color: var(--tekst);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: var(--tekst);
+  margin: 5px;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+.intro {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #111111, #43245e, #111111);
+}
+
+h1 {
+  font-size: 42px;
+  color: var(--groen);
+}
+
+h2 {
+  color: var(--roze);
+}
+
+h3 {
+  color: var(--blauw);
+}
+
+p {
+  line-height: 1.6;
+}
+
+a {
+  color: var(--blauw);
+}
+
+a:hover {
+  color: var(--roze);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--groen);
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #222222;
+}
