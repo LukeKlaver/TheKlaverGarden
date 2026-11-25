@@ -222,14 +222,14 @@ Ik wil beginnen met een duidelijke titel, een korte introductie en verschillende
 
 **Welke HTML-elementen horen bij mijn schetsen?**
 **Onderdeel uit mijn schets HTML-element Waarom?**
-TheKlaverGarden bovenaan <header> Bovenste gedeelte van de website
-Navigatie <nav> en <a> Hiermee navigeert de bezoeker
-Grote titel <h1> Belangrijkste kop
-Welkomsttekst <p> Korte introductie
-Ontdek-knop <a> Linkt naar een ander onderdeel
-Over mijn Garden <section> en <h2> Nieuw inhoudelijk onderdeel
-DJ-afbeelding <img> Laat mijn hobby zien
-Muziek en genres <section> en <h2> Informatie over mijn muziek
+TheKlaverGarden bovenaan **header** Bovenste gedeelte van de website
+Navigatie **nav** en **a** Hiermee navigeert de bezoeker
+Grote titel **h1** Belangrijkste kop
+Welkomsttekst **p** Korte introductie
+Ontdek-knop **a** Linkt naar een ander onderdeel
+Over mijn Garden **section** en **h2** Nieuw inhoudelijk onderdeel
+DJ-afbeelding **img** Laat mijn hobby zien
+Muziek en genres **section** en **h2** Informatie over mijn muziek
 
 **Wat hoort bij CSS?** De gekleurde lasers, donkere achtergrond, vloeiende vormen, lettertypes en de afmetingen van de onderdelen.
 
