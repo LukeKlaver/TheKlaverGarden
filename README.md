@@ -191,7 +191,8 @@ Daarom wil ik niet overal hetzelfde lettertype gebruiken, maar verschil maken tu
 ### Mobile-first schetsen – TheKlaverGarden
 
 ![alt text](readme-images/MobileFirstSchetsen.png)
-Wat heb ik gedaan?
+
+**Wat heb ik gedaan?**
 
 Na het maken van mijn Crazy 8 ben ik verdergegaan met het uitwerken van verschillende mobile-first schetsen voor mijn Digital Garden.
 Ik heb hiervoor ideeën uit mijn Crazy 8 gecombineerd met mijn visual research. Daarin kwamen vooral donkere achtergronden, gekleurde lasers, vloeiende vormen en de sfeer van DJ'en en feesten naar voren.
