@@ -271,3 +271,199 @@ Eerste concept Garden
 ![alt text](readme-images/Gardenopzet2.png)
 
 ![alt text](readme-images/Gardenopzet3.png)
+
+## Opdracht 16 – Van one-column layout naar responsive design
+
+**Wat ga ik onderzoeken?**
+
+Voor deze opdracht ga ik kijken hoe mijn website TheKlaverGarden zich aanpast aan verschillende schermformaten.
+
+Ik heb mijn website mobile-first opgebouwd met een one-column layout. Hierdoor staat alle informatie onder elkaar. Op een telefoon werkt dit goed als uitgangspunt, maar op een groter scherm kan er veel lege ruimte ontstaan.
+
+**Wat kan ik verbeteren?**
+
+Bij het bekijken van mijn eerste ontwerp zie ik een aantal punten die ik verder wil onderzoeken:
+
+- **Breedte van de website:** Op een groot scherm blijft de inhoud vrij smal. Ik wil kijken hoe ik de extra ruimte beter kan gebruiken.
+- **Afbeeldingen:** De afbeeldingen moeten meegroeien of kleiner worden zonder buiten het scherm te vallen.
+- **Tekst:** De teksten moeten goed leesbaar blijven en niet te lange regels krijgen.
+- **Indeling:** Op een groter scherm kan ik bepaalde onderdelen naast elkaar zetten in plaats van alles onder elkaar.
+- **Navigatie:** De links moeten op zowel een telefoon als een computer duidelijk en bruikbaar blijven.
+
+**Wat wil ik aanpassen?**
+
+Ik wil mijn website op mobiele schermen in één kolom houden. Zodra er meer ruimte beschikbaar is, wil ik onderzoeken of ik bijvoorbeeld een afbeelding en een tekst naast elkaar kan plaatsen.
+
+Hiervoor kan ik CSS Grid en media queries gebruiken. Ik wil het ontwerp op verschillende schermbreedtes testen om te ontdekken wanneer een verandering nodig is.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat responsive design niet alleen betekent dat een website op een telefoon en computer past. De indeling moet zich ook aanpassen aan de beschikbare ruimte.
+
+Ik wil daarom niet alleen naar vaste schermformaten kijken, maar vooral bepalen wanneer mijn ontwerp minder goed werkt en op dat moment de layout aanpassen.
+
+### Opdracht 17 – Responsive voorbeelden zoeken
+
+**Wat heb ik gedaan?**
+
+Voor deze opdracht heb ik drie websites geselecteerd om te onderzoeken hoe responsive design wordt toegepast.
+
+Ik heb gekeken naar Spotify, Apple en Whimsical.club. Hierbij wil ik vooral letten op hoe de websites omgaan met verschillende schermformaten en hoe de indeling verandert.
+
+1. Spotify
+
+Website: https://open.spotify.com/
+
+Spotify vind ik interessant omdat de website een donkere vormgeving gebruikt die goed bij mijn DJ-onderwerp past.
+
+Ik wil vooral onderzoeken hoe de muziekafbeeldingen, navigatie en verschillende onderdelen worden ingedeeld op een klein en groot scherm.
+![alt text](readme-images/Spotifyvoobeeld.png)
+
+2. Apple
+
+Website: https://www.apple.com/nl/
+
+Apple vind ik interessant vanwege de grote afbeeldingen, duidelijke titels en het gebruik van witruimte.
+
+Ik wil kijken hoe de verhouding tussen tekst en afbeeldingen verandert wanneer het scherm smaller wordt.
+![alt text](readme-images/Applevoorbeeld.png)
+
+3. Whimsical.club
+
+Website: https://whimsical.club/
+
+Deze website heb ik eerder onderzocht bij opdracht 1. De speelse vormgeving en interacties spraken mij toen al aan.
+
+Ik wil nu vooral onderzoeken hoe de website op verschillende schermformaten werkt en welke onderdelen ik kan gebruiken als inspiratie voor TheKlaverGarden.
+
+**Wat neem ik mee naar mijn eigen ontwerp?**
+
+Ik wil de donkere vormgeving van Spotify combineren met een duidelijke indeling en de speelse interacties die ik bij Whimsical.club interessant vind.
+
+Voor TheKlaverGarden wil ik op mobiele schermen beginnen met één kolom. Op grotere schermen wil ik meer gebruikmaken van de beschikbare ruimte, bijvoorbeeld door tekst en afbeeldingen naast elkaar te plaatsen.
+
+**Wat wil ik leren?**
+
+Ik wil beter begrijpen wanneer een website een andere indeling nodig heeft. Door verschillende websites te bekijken en de schermbreedte aan te passen, kan ik ontdekken welke oplossingen goed werken en welke ik zelf kan toepassen.
+
+## Samen schetsen met klasgenoten
+
+![alt text](readme-images/FeedbackofideeChloe.png)
+
+![alt text](readme-images/FeedbackPlamedie.png)
+
+### Wat heb ik gedaan?
+
+Tijdens de les hebben we samen met klasgenoten verschillende ideeën voor onze Digital Gardens geschetst. Ik heb samen met Pascha, Plamedie en Chloe gewerkt. We wisselden onze ontwerpen met elkaar uit en gingen verder met het bedenken van nieuwe ideeën voor elkaars websites.
+
+Ik heb zelf ook schetsen gemaakt voor de Digital Gardens van Pascha, Plamedie en Chloe. Hierdoor moest ik nadenken over andere onderwerpen en ontwerpstijlen dan alleen mijn eigen Garden.
+
+Andersom hebben mijn klasgenoten ook meegedacht over TheKlaverGarden. Zo ontstonden er nieuwe ideeën voor de vormgeving en indeling van mijn website.
+
+**Wat kwam eruit?**
+
+Tijdens het schetsen kwamen verschillende ideeën naar voren. Voor mijn Garden werd er bijvoorbeeld geëxperimenteerd met grote opvallende letters, DJ-apparatuur, muziekknoppen, lichtstralen en gekleurde vormen.
+
+Vooral de ideeën met grote typografie en ronde vormen die lijken op draaitafels of speakers vond ik interessant. Deze sluiten goed aan bij mijn onderwerp DJ'en en mijn eerdere visual research.
+
+Ook zag ik verschillende manieren waarop je de inhoud van een website kunt indelen, bijvoorbeeld met afbeeldingen, teksten en interactieve onderdelen.
+
+**Wat heb ik geleerd**
+
+Ik heb geleerd dat het handig is om anderen mee te laten denken over mijn ontwerp. Zelf blijf ik soms te veel bij één idee, terwijl klasgenoten vanuit een andere manier naar mijn onderwerp kijken.
+
+Door ook voor anderen te schetsen, moest ik creatiever nadenken en experimenteren met verschillende vormen en indelingen.
+
+Ik heb daarnaast geleerd dat je ideeën uit verschillende schetsen kunt combineren om tot een sterker ontwerp te komen.
+
+**Wat neem ik mee naar TheKlaverGarden?**
+
+Ik wil de grote typografie, gekleurde lasers en ronde DJ-elementen verder onderzoeken. Deze onderdelen passen bij mijn eigen schetsen en bij de sfeer die ik wil overbrengen.
+
+De schetssessie heeft mij geholpen om breder naar mijn ontwerp te kijken en nieuwe mogelijkheden te ontdekken voor de verdere ontwikkeling van TheKlaverGarden.
+
+## Van mijn eerste website naar TheKlaverGarden 🌱
+
+### Versie 1 – De eerste opzet
+
+Ik ben begonnen met een eenvoudige website over mijn passie voor DJ'en. Met HTML heb ik de belangrijkste onderdelen gemaakt, zoals mijn introductie, DJ-ervaringen en favoriete muziekgenres.
+
+Met CSS heb ik een donkere achtergrond, gekleurde titels en een eerste gradient toegevoegd.
+
+**Wat heb ik geleerd?**  
+Ik heb geleerd hoe HTML en CSS samenwerken en hoe ik mijn mobile-first schets kan omzetten naar een werkende website.
+
+![alt text](readme-images/Gardenopzet1.png)
+
+![alt text](readme-images/Gardenopzet2.png)
+
+![alt text](readme-images/Gardenopzet3.png)
+
+### Versie 2 – Meer vormgeving en structuur
+
+Toen ik mijn eerste website bekeek, vond ik hem nog vrij standaard. Daarom ben ik teruggegaan naar mijn visual research en schetsen.
+
+Ik heb de website verbeterd met behulp van de opdrachten over **contrast, witruimte, hiërarchie en grid (opdracht 18 t/m 21)**.
+
+Ik heb grotere titels, meer ruimte tussen onderdelen, opvallendere lasers en een responsive indeling toegevoegd. Ook heb ik een light en dark mode gemaakt met `light-dark()`.
+
+**Wat heb ik geleerd?**  
+Ik heb geleerd dat een website niet alleen mooi moet zijn, maar ook overzichtelijk. Met CSS Grid en media queries kan ik de indeling aanpassen aan verschillende schermformaten.
+
+![alt text](readme-images/image0.png)
+![alt text](readme-images/image-1.png)
+![alt text](readme-images/image-2.png)`
+![alt text](readme-images/image-3.png)
+
+### Versie 3 – Van website naar interactieve Garden
+
+Ondanks de verbeteringen vond ik mijn website nog te veel lijken op een normale informatieve pagina. Ik miste de gekkigheid uit mijn Crazy 8 en de schetsen die ik samen met klasgenoten had gemaakt.
+
+Daarom heb ik opnieuw gekeken naar mijn ideeën over DJ-apparatuur, lasers, grote typografie en vloeiende vormen.
+
+Ik heb verschillende nieuwe onderdelen toegevoegd:
+
+- **Vinylplaten** waarmee bezoekers door mijn Garden navigeren.
+- **Een draaitafel** die reageert als je er met de muis overheen gaat.
+- **Grote, schuine letters en lasers** voor een feestelijke uitstraling.
+- **Een geheim klavertje** dat bezoekers zelf kunnen openklappen.
+
+Hierdoor kunnen bezoekers mijn Garden niet alleen bekijken, maar ook zelf dingen ontdekken.
+
+**Wat heb ik geleerd?**  
+Ik heb geleerd dat ik met eenvoudige HTML en CSS al veel leuke interacties kan maken. Hiervoor heb ik onder andere **hover** **transform** **border-radius** **gradients** en het HTML-element **details** gebruikt.
+
+![alt text](readme-images/Begin.png)
+![alt text](readme-images/2.png)
+![alt text](readme-images/3.png)
+![alt text](readme-images/4.png)
+![alt text](readme-images/5.png)
+![alt text](readme-images/6.png)
+![alt text](readme-images/7.png)
+![alt text](readme-images/8.png)
+
+### Mijn conclusie
+
+Tijdens deze sprint heb ik gemerkt dat ontwerpen niet in één keer klaar is. Door steeds terug te kijken naar mijn onderzoek, nieuwe dingen uit te proberen en mijn ontwerp aan te passen, is TheKlaverGarden steeds persoonlijker geworden.
+
+**Mijn grootste leerpunt:** een Digital Garden hoeft geen standaard website te zijn. Juist door te experimenteren met vormen, kleuren en interacties kan ik mijn eigen stijl laten zien.
+
+Ik ben vooral blij dat de ideeën uit mijn eerste schetsen nu echt terugkomen in mijn website!
+
+### Bronnen die ik heb gebruikt
+
+- [MDN – CSS Gradients](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients) – Voor de lasers en achtergronden.
+- [MDN – Transform](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform) – Voor draaiende en bewegende onderdelen.
+- [MDN – Details](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details) – Voor het geheime klavertje.
+- [MDN – CSS Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout) – Voor de responsive indeling.
+- [MDN – Light-dark](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/light-dark) – Voor light en dark mode.
+
+### Sprint 1 – Eindreflectie
+
+Tijdens sprint 1 heb ik veel geleerd over het ontwerpen en bouwen van een website. Ik ben begonnen met onderzoek en schetsen en heb dit uiteindelijk omgezet naar een werkende Digital Garden.
+
+Mijn grootste uitdaging was om mijn website niet te standaard te maken. Door opnieuw naar mijn visual research en Crazy 8 te kijken, kwam ik op nieuwe ideeën voor interacties en vormgeving.
+
+Ik ben vooral blij met de vinylplaten, de draaitafel en de speelse uitstraling van mijn Garden. Ik heb geleerd dat je met HTML en CSS veel meer kunt maken dan ik eerst dacht.
+
+In sprint 2 wil ik verder experimenteren met interacties, beweging en de beleving van muziek.
