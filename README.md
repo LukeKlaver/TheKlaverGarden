@@ -382,7 +382,7 @@ Ik wil de grote typografie, gekleurde lasers en ronde DJ-elementen verder onderz
 
 De schetssessie heeft mij geholpen om breder naar mijn ontwerp te kijken en nieuwe mogelijkheden te ontdekken voor de verdere ontwikkeling van TheKlaverGarden.
 
-## Van mijn eerste website naar TheKlaverGarden 🌱
+## Van mijn eerste website naar TheKlaverGarden
 
 ### Versie 1 – De eerste opzet
 
