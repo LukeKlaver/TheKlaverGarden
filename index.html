@@ -7,223 +7,315 @@
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body>
+  <body id="top">
+    <!-- NAVIGATIE -->
+
     <header>
-      <p class="logo">TheKlaverGarden ♣</p>
+      <a class="logo" href="#top">TheKlaverGarden ♣</a>
 
       <nav>
-        <a href="#over">Over mij</a>
-        <a href="#dj">DJ'en</a>
-        <a href="#muziek">Muziek</a>
+        <a href="#ontdek">Ontdek</a>
+        <a href="#deck">DJ Deck</a>
         <a href="#feest">Feesten</a>
-        <a href="#garden">Garden</a>
+        <a href="#over">Over mij</a>
+        <a href="#idee">Plant een idee</a>
       </nav>
     </header>
 
     <main>
-      <!-- Introductie -->
+      <!-- 1. LASER INTRO -->
 
       <section class="intro">
-        <p class="kleine-titel">WELCOME TO MY WORLD</p>
+        <header>
+          <p class="label">WELCOME TO MY CRAZY GARDEN</p>
 
-        <h1>THE KLAVER GARDEN</h1>
+          <h1>THE<br />KLAVER<br />GARDEN ♣</h1>
+
+          <p>
+            Geen gewone website, maar mijn eigen digitale feesttuin vol house,
+            tech-house en gekleurde lichten.
+          </p>
+
+          <a class="knop" href="#ontdek"> Stap mijn Garden binnen ↓ </a>
+        </header>
+
+        <img
+          src="djfotos/djfotoprofessioneel.png"
+          alt="Professionele DJ-foto van Luke"
+        />
+      </section>
+
+      <!-- 2. VINYL NAVIGATIE -->
+
+      <section id="ontdek" class="ontdek">
+        <p class="label">WAAR WIL JE HEEN?</p>
+
+        <h2>VERDWAAL IN MIJN GARDEN</h2>
 
         <p>
-          Een digitale feesttuin vol house, tech-house, lasers en DJ-ervaringen.
+          Je hoeft niet alles op volgorde te bekijken. Kies een plaat en ontdek
+          mijn wereld!
         </p>
 
-        <a class="knop" href="#over"> Ontdek mijn Garden ↓ </a>
+        <nav class="platen" aria-label="Ontdek de Garden">
+          <a class="plaat" href="#deck">
+            <span>DJ DECK</span>
+          </a>
+
+          <a class="plaat" href="#feest">
+            <span>FEESTEN</span>
+          </a>
+
+          <a class="plaat" href="#over">
+            <span>OVER MIJ</span>
+          </a>
+        </nav>
+
+        <p class="hint">↑ Klik op een vinylplaat!</p>
       </section>
 
-      <!-- Over mij -->
+      <!-- 3. DJ DECK -->
 
-      <section id="over" class="blok">
-        <div class="tekst">
-          <p class="kleine-titel">01 / MIJN VERHAAL</p>
+      <section id="deck" class="deck">
+        <p class="label">01 / BEHIND THE DECKS</p>
 
-          <h2>Welkom in mijn wereld</h2>
+        <h2>LET'S MIX!</h2>
 
-          <p>
-            Welkom bij TheKlaverGarden! Ik ben Luke en een van mijn grootste
-            hobby's is DJ'en. Vooral house en tech-house vind ik geweldig.
-          </p>
+        <p>
+          DJ'en is een van mijn grootste hobby's. Ik vind het geweldig om
+          nummers te mixen en mensen mee te nemen in de muziek.
+        </p>
 
-          <p>
-            Wat ik zo leuk vind aan DJ'en is dat je met muziek een bepaalde
-            sfeer kunt maken. Van een rustige opbouw tot het moment waarop
-            iedereen begint te dansen.
-          </p>
+        <p>Beweeg je muis over de draaitafel!</p>
 
-          <p>
-            Met deze digitale tuin wil ik je meenemen in mijn wereld vol muziek,
-            verlichting en feestbeleving.
-          </p>
-        </div>
+        <figure class="draaitafel" aria-label="Illustratie van een vinylplaat">
+          <span class="vinyl">
+            <span class="midden">♣</span>
+          </span>
+        </figure>
 
-        <div class="afbeelding">
+        <figure class="fotogrid">
+          <img src="djfotos/djsetfoto.png" alt="Foto van mijn DJ-set" />
+
           <img
-            src="oefeningen/presentatie/ss fotos/Licht en kleur.png"
-            alt="Gekleurde lichtstralen tijdens een feest"
+            src="djfotos/djfotovanachter.png"
+            alt="DJ-foto vanuit een ander perspectief"
           />
-        </div>
+        </figure>
+
+        <h3>Achter de decks</h3>
+
+        <p>
+          Tijdens het draaien let ik op de beat, de bas en hoe nummers in elkaar
+          overlopen. Het mooiste vind ik wanneer iedereen helemaal opgaat in de
+          muziek.
+        </p>
       </section>
 
-      <!-- Mijn DJ-wereld -->
-
-      <section id="dj" class="blok">
-        <div class="afbeelding">
-          <img
-            src="oefeningen/presentatie/ss fotos/DJ inspo Apparatuur.png"
-            alt="Een DJ-controller met knoppen en draaitafels"
-          />
-        </div>
-
-        <div class="tekst">
-          <p class="kleine-titel">02 / ACHTER DE DECKS</p>
-
-          <h2>Mijn DJ-wereld</h2>
-
-          <p>
-            Als DJ vind ik het leuk om verschillende nummers met elkaar te
-            mixen. Ik let daarbij op het ritme, de overgang tussen nummers en de
-            energie van de muziek.
-          </p>
-
-          <p>
-            DJ-apparatuur vind ik ook interessant. De verschillende knoppen,
-            draaitafels en lichtjes geven mij inspiratie voor het ontwerp van
-            mijn website.
-          </p>
-
-          <a class="knop" href="#muziek"> Ontdek mijn muziek → </a>
-        </div>
-      </section>
-
-      <!-- Muziek -->
+      <!-- 4. HOUSE EN TECH-HOUSE -->
 
       <section id="muziek" class="muziek">
-        <p class="kleine-titel">03 / SOUND OF MY GARDEN</p>
+        <p class="label">02 / SOUND OF MY GARDEN</p>
 
-        <h2>Muziek & genres</h2>
+        <h2>WHAT'S YOUR VIBE?</h2>
+
+        <section class="muziekblokken" aria-label="Muziekgenres">
+          <article>
+            <h3>HOUSE ♫</h3>
+
+            <p>
+              House heeft een fijne groove en een ritme waarop je lekker kunt
+              dansen.
+            </p>
+          </article>
+
+          <article>
+            <h3>TECH-HOUSE ♫</h3>
+
+            <p>
+              Tech-house vind ik vet vanwege de stevige bas, beats en energieke
+              opbouw.
+            </p>
+          </article>
+        </section>
 
         <p>
-          Muziek staat centraal in mijn Garden. Vooral house en tech-house
-          spreken mij aan door het ritme, de bas en de energie.
+          Ik ontdek graag nieuwe tracks en vind het leuk om verschillende
+          stijlen met elkaar te combineren.
         </p>
-
-        <div class="kaarten">
-          <article>
-            <h3>HOUSE</h3>
-
-            <p>
-              House herken ik aan het ritme en de fijne sfeer. Het is muziek
-              waarbij ik graag nieuwe nummers ontdek.
-            </p>
-          </article>
-
-          <article>
-            <h3>TECH-HOUSE</h3>
-
-            <p>
-              Tech-house heeft vaak een stevige beat en een energieke baslijn.
-              Dit draai ik graag tijdens het DJ'en.
-            </p>
-          </article>
-
-          <article>
-            <h3>DJ-SETS</h3>
-
-            <p>
-              Ik vind het leuk om nummers te combineren en een goede opbouw te
-              maken. Zo probeer ik mensen mee te nemen in de muziek.
-            </p>
-          </article>
-        </div>
       </section>
 
-      <!-- Feesten -->
+      <!-- 5. CROWD EN FEESTEN -->
 
-      <section id="feest" class="blok">
-        <div class="tekst">
-          <p class="kleine-titel">04 / FEEL THE ENERGY</p>
+      <section id="feest" class="feest">
+        <p class="label">03 / FEEL THE ENERGY</p>
 
-          <h2>Meer dan alleen muziek</h2>
-
-          <p>
-            Voor mij is DJ'en meer dan alleen het afspelen van nummers. Het gaat
-            ook om de sfeer van een feest.
-          </p>
-
-          <p>
-            Gekleurde lasers, verlichting, dansende mensen en een goede DJ-set
-            zorgen samen voor een bijzondere ervaring.
-          </p>
-
-          <p>Deze energie wil ik ook laten terugkomen in TheKlaverGarden.</p>
-        </div>
-
-        <div class="afbeelding">
-          <img
-            src="oefeningen/presentatie/ss fotos/Feesten en publiek.png"
-            alt="Publiek dat geniet van een feest"
-          />
-        </div>
-      </section>
-
-      <!-- Mijn Digital Garden -->
-
-      <section id="garden" class="blok">
-        <div class="afbeelding">
-          <img
-            src="oefeningen/presentatie/ss fotos/Mijn digitale tuin 2.png"
-            alt="Blauwe lichtgevende paddenstoelen"
-          />
-        </div>
-
-        <div class="tekst">
-          <p class="kleine-titel">05 / THE DIGITAL GARDEN</p>
-
-          <h2>Waarom een Garden?</h2>
-
-          <p>
-            Ik wil niet zomaar een normale website maken met informatie over
-            DJ'en.
-          </p>
-
-          <p>
-            TheKlaverGarden moet een plek worden waar bezoekers zelf dingen
-            kunnen ontdekken en ervaren.
-          </p>
-
-          <p>
-            Mijn inspiratie komt van lichtgevende natuur, DJ-apparatuur en de
-            sfeer van housefeesten.
-          </p>
-
-          <p>
-            Ik wil deze werelden combineren met kleuren, vormen en interacties.
-          </p>
-        </div>
-      </section>
-
-      <!-- Afsluiting -->
-
-      <section class="afsluiting">
-        <p class="kleine-titel">KEEP EXPLORING</p>
-
-        <h2>BELEEF DE MUZIEK</h2>
+        <h2>THIS IS WHAT IT'S ABOUT!</h2>
 
         <p>
-          Dit is mijn digitale tuin. Een plek die ik verder wil laten groeien
-          met nieuwe ideeën en ervaringen.
+          Voor mij draait een goed feest om veel meer dan alleen muziek. De
+          mensen, lichten en sfeer maken het compleet.
         </p>
 
-        <a class="knop" href="#top"> Terug naar boven ↑ </a>
+        <figure class="crowdfoto">
+          <img
+            src="djfotos/djfotocrowd.png"
+            alt="Twee feestgangers vooraan en Luke achter de DJ-set"
+          />
+
+          <figcaption>
+            De sfeer op een feest terwijl ik achter de DJ-set sta.
+          </figcaption>
+        </figure>
+
+        <figure class="fotogrid">
+          <img
+            src="djfotos/djfotolukefeesterig.png"
+            alt="Luke tijdens een feest"
+          />
+
+          <img
+            src="djfotos/djfotolukelachend.png"
+            alt="Luke lachend op een foto"
+          />
+        </figure>
+
+        <p>Dit soort momenten zijn precies waarom ik DJ'en zo leuk vind!</p>
+      </section>
+
+      <!-- 6. OVER MIJ EN MITCH -->
+
+      <section id="over" class="over">
+        <p class="label">04 / GET TO KNOW ME</p>
+
+        <h2>WIE ZIT ER ACHTER DE DECKS?</h2>
+
+        <section class="overgrid">
+          <img src="djfotos/djfotoluke.png" alt="Foto van Luke" />
+
+          <section class="bio">
+            <h3>HEY, IK BEN LUKE!</h3>
+
+            <p>
+              Welkom in mijn digitale wereld! Ik hou van DJ'en, muziek ontdekken
+              en natuurlijk van een goed feest.
+            </p>
+
+            <p>
+              Met TheKlaverGarden wil ik laten zien waarom ik dit zo leuk vind.
+            </p>
+          </section>
+        </section>
+
+        <h3>DJ'EN MET MITCH ♫</h3>
+
+        <p>
+          Ik draai ook samen met mijn broer Mitch. Muziek is iets wat we allebei
+          geweldig vinden en graag samen doen.
+        </p>
+
+        <figure class="fotogrid">
+          <img src="djfotos/djfotomitch&luke.png" alt="Mitch en Luke samen" />
+
+          <img
+            src="djfotos/djfotomitchenlukefeestig.png"
+            alt="Mitch en Luke tijdens een feest"
+          />
+        </figure>
+      </section>
+
+      <!-- 7. GEHEIME GARDEN -->
+
+      <section class="geheim">
+        <p class="label">05 / SECRET GARDEN</p>
+
+        <h2>JE HEBT IETS GEVONDEN!</h2>
+
+        <p>
+          In een echte Garden moet je ook onverwachte dingen kunnen ontdekken.
+        </p>
+
+        <details>
+          <summary>♣ Open het geheime klavertje</summary>
+
+          <p>
+            Welkom in mijn geheime hoekje! Hier wil ik later meer gekke
+            experimenten en DJ-ideeën toevoegen.
+          </p>
+
+          <p>KEEP THE MUSIC ALIVE ♫</p>
+        </details>
+      </section>
+
+      <!-- 8. FORMULIER -->
+
+      <section id="idee" class="idee">
+        <p class="label">06 / LET MY GARDEN GROW</p>
+
+        <h2>PLANT EEN IDEE</h2>
+
+        <p>
+          Welke track, muziekstijl of gekke interactie past volgens jou in mijn
+          digitale tuin?
+        </p>
+
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input
+            type="hidden"
+            name="access_key"
+            value="489b5892-9b73-4f6c-a5e8-2500620e9c56"
+          />
+
+          <fieldset>
+            <legend>Jouw idee</legend>
+
+            <label>
+              Naam
+              <input
+                type="text"
+                name="naam"
+                placeholder="Hoe heet je?"
+                required
+              />
+            </label>
+
+            <label>
+              E-mailadres
+              <input
+                type="email"
+                name="email"
+                placeholder="jij@voorbeeld.nl"
+                required
+              />
+            </label>
+
+            <label>
+              Jouw idee voor mijn Garden
+              <textarea
+                name="bericht"
+                placeholder="Bijvoorbeeld: een draaiende discobal..."
+                required
+              ></textarea>
+            </label>
+          </fieldset>
+
+          <button type="submit">Plant mijn idee ♣</button>
+        </form>
       </section>
     </main>
 
-    <footer id="top">
-      <p>TheKlaverGarden ♣</p>
+    <!-- FOOTER -->
+
+    <footer>
+      <h2>THE GARDEN NEVER ENDS ♣</h2>
+
+      <p>
+        Een digitale tuin die blijft groeien met nieuwe muziek, ideeën en
+        experimenten.
+      </p>
+
+      <a class="knop" href="#top"> Terug naar boven ↑ </a>
+
       <p>Gemaakt voor CMD – Het web is voor iedereen</p>
     </footer>
   </body>

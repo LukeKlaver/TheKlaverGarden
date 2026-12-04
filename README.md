@@ -467,3 +467,79 @@ Mijn grootste uitdaging was om mijn website niet te standaard te maken. Door opn
 Ik ben vooral blij met de vinylplaten, de draaitafel en de speelse uitstraling van mijn Garden. Ik heb geleerd dat je met HTML en CSS veel meer kunt maken dan ik eerst dacht.
 
 In sprint 2 wil ik verder experimenteren met interacties, beweging en de beleving van muziek.
+
+##### Sprint 2
+
+## Welingelichte Cookie Consent
+
+![alt text](readme-images/Paradiso.png)
+
+![alt text](readme-images/Volkskrant.png)
+
+![alt text](readme-images/Cookies.png)
+
+**Formulier**
+
+![alt text](readme-images/FormulierHTML.png)
+
+### Foto selectie voor de garden:
+
+**Eigen gemaakte DJfotos op de verjdaardag van me broer en moeder**
+
+![alt text](djfotos/djfotocrowd.png)
+
+![alt text](djfotos/djfotoluke.png)
+
+![alt text](djfotos/djfotolukefeesterig.png)
+
+![alt text](djfotos/djfotolukelachend.png)
+
+![alt text](djfotos/djfotomitch&luke.png)
+
+![alt text](djfotos/djfotomitchenlukefeestig.png)
+
+![alt text](djfotos/djfotoprofessioneel.png)
+
+![alt text](djfotos/djfotovanachter.png)
+
+![alt text](djfotos/djsetfoto.png)
+
+### Nieuwe iteratie – Mijn Garden persoonlijker maken
+
+Ik heb TheKlaverGarden verder ontwikkeld met de technieken uit mijn HTML- en CSS-practicums.
+
+**Mijn eigen DJ-foto's**
+
+Ik heb de inspiratieafbeeldingen vervangen door mijn eigen DJ-foto's. Hierdoor laat de website nu mijn persoonlijke ervaringen zien. Ook heb ik foto's toegevoegd van mijn broer Mitch, met wie ik samen DJ.
+
+De crowd-foto heb ik extra groot geplaatst, omdat deze goed laat zien welke sfeer ik tijdens het DJ'en wil creëren.
+
+**Terug naar mijn schetsen**
+
+Ik heb opnieuw gekeken naar mijn Laser Intro, DJ Deck, Fluid Garden en Crowd/Festival-schetsen. Deze ideeën komen nu terug in de vormgeving, bijvoorbeeld met gekleurde lasers, vinylplaten, ronde vormen en opvallende foto's.
+
+**Technieken uit de practicums**
+
+Ik heb CSS Grid en media queries gebruikt voor de responsive indeling. Met linear-gradients, radial-gradients en custom properties heb ik de kleuren en achtergronden gemaakt.
+
+Ook heb ik een light en dark mode toegevoegd met **light-dark** en verschillende hover-effecten gemaakt met **transition** en **transform**.
+
+Als laatste heb ik een formulier toegevoegd waarin bezoekers ideeën kunnen invullen. Hierbij heb ik de HTML-elementen en CSS-states uit het formulierenpracticum gebruikt.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd hoe ik verschillende technieken uit mijn practicums kan combineren om mijn eigen ontwerp verder te ontwikkelen.
+
+Door mijn eigen foto's, onderzoek en schetsen te gebruiken voelt TheKlaverGarden steeds meer als een persoonlijke digitale tuin in plaats van een standaard website.
+
+### Dark patterns
+
+**soorten dark patterns**
+![alt text](readme-images/DefinitionDarkPatterns.png)
+**schets dark patterns Amazon**
+![alt text](readme-images/DarkPatternsSchets.png)
+**Herontwerp**
+![alt text](readme-images/Herontwerp.png)
+
+**Vette website die ik inspirerend vind**
+https://designformusic.com/
