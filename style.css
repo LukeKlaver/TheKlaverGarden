@@ -60,20 +60,47 @@ nav {
   margin-top: 15px;
 }
 
-nav a {
+/* WCAG - duidelijke navigatie */
+
+body > header nav a {
+  display: inline-block;
+  padding: 12px 16px;
+  min-height: 44px;
+
   color: var(--tekst);
+  background: var(--vlak);
+  border: 2px solid var(--rand);
+  border-radius: 25px;
+
   text-decoration: none;
+  transition: 0.3s;
+}
+
+body > header nav a:hover {
+  border-color: var(--roze);
+  background: var(--achtergrond);
+}
+
+body > header nav a:focus-visible {
+  outline: 3px solid var(--groen);
+  outline-offset: 3px;
+  text-decoration: underline;
 }
 
 main {
-  /* max-width: 1150px; */
-  margin: auto;
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
 
+.intro {
+  max-width: none;
+  width: 100%;
+}
+
 section {
+  max-width: 1150px;
+  margin: auto;
   padding: 75px 25px;
 }
 
@@ -621,6 +648,19 @@ footer p {
   }
 }
 
+@media (min-width: 1440px) {
+  .muziek {
+    .muziekblokken {
+      article {
+        p {
+          font-size: 1.5rem;
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+
 /* MINDER BEWEGING */
 
 @media (prefers-reduced-motion: reduce) {
@@ -650,4 +690,32 @@ footer p {
 .overgrid,
 .bio {
   padding: 0;
+}
+
+/* Toegankelijkheid - skiplink */
+
+.skiplink {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  padding: 12px;
+  background: var(--groen);
+  color: var(--achtergrond);
+  z-index: 10;
+}
+
+.skiplink:focus {
+  top: 10px;
+}
+
+/* WCAG - grotere klikvlakken */
+
+body > header nav a {
+  display: inline-block;
+  padding: 12px 8px;
+}
+
+.plaat:focus-visible {
+  outline: 4px solid var(--groen);
+  outline-offset: 6px;
 }

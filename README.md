@@ -119,6 +119,10 @@ je kijkt eerst naar je eigen idee, daarna ga je kijken naar abstracte ideeen daa
 2 Zinnen waar jou garden over gaat en welke content je dat wil doen
 mijn idee is DJ en de content kan ik maken met veel animaties en beeld en sound
 
+VISUAL RESEARCH
+![alt text](readme-images/DirecteVisueleBeelden.png)
+![alt text](readme-images/AbstracteVisueleVertaling.png)
+![alt text](readme-images/UitgangspuntenOpschrijven.png)
 welk idee crazy 8 wil je uitvoeren?
 ![alt text](readme-images/crazy8.png)
 
@@ -522,7 +526,7 @@ Ik heb opnieuw gekeken naar mijn Laser Intro, DJ Deck, Fluid Garden en Crowd/Fes
 
 Ik heb CSS Grid en media queries gebruikt voor de responsive indeling. Met linear-gradients, radial-gradients en custom properties heb ik de kleuren en achtergronden gemaakt.
 
-Ook heb ik een light en dark mode toegevoegd met **light-dark** en verschillende hover-effecten gemaakt met **transition** en **transform**.
+Ook heb ik een light en dark mode toegevoegd met **light-dark** en verschillende hover-effecten gemaakt met **transition** en **transform**. Dit werkt alleen nog niet goed tot niet dus wil hier later even voor zitten om die werkend te maken.
 
 Als laatste heb ik een formulier toegevoegd waarin bezoekers ideeën kunnen invullen. Hierbij heb ik de HTML-elementen en CSS-states uit het formulierenpracticum gebruikt.
 
@@ -534,6 +538,7 @@ Door mijn eigen foto's, onderzoek en schetsen te gebruiken voelt TheKlaverGarden
 
 ### Dark patterns
 
+Amazon.com
 **soorten dark patterns**
 ![alt text](readme-images/DefinitionDarkPatterns.png)
 **schets dark patterns Amazon**
@@ -543,3 +548,66 @@ Door mijn eigen foto's, onderzoek en schetsen te gebruiken voelt TheKlaverGarden
 
 **Vette website die ik inspirerend vind**
 https://designformusic.com/
+
+**Verbetering in intro**
+
+![alt text](readme-images/introverbetering.png)
+
+**Een grotere Laser Intro**
+ik had hulp gevraagd aan de studentassistenten. Ik wilde mijn introductie groter maken, omdat deze nog te veel binnen een smalle kolom stond.
+
+Samen hebben we mijn CSS aangepast. We hebben de max - width van de intro weggehaald en de indeling van main veranderd. Hierdoor loopt de Laser Intro nu over de volledige breedte van het scherm.
+Nu is het de bedoeling dat ik de rest van de pagina passend maakt bij de intro.
+
+**Semantische HTML verbeteren**
+Daarnaast heb ik mijn HTML verder verbeterd. Ik gebruikte eerst meerdere div-elementen, terwijl er ook HTML-elementen bestaan die beter aangeven wat de inhoud betekent.
+Ik heb onder andere nav gebruikt voor de vinylplaten waarmee bezoekers navigeren en figure voor mijn foto's en de draaitafel.
+Hierdoor is mijn HTML overzichtelijker en heeft de structuur meer betekenis.
+
+**Responsive design**
+
+Met CSS Grid en media queries heb ik ervoor gezorgd dat de introductie op een groter scherm uit twee kolommen bestaat. Op een mobiel scherm staan de tekst en afbeelding onder elkaar.
+
+Ik heb ook geëxperimenteerd met een grotere lettergrootte voor de teksten in de muziekkaarten op brede schermen.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat een kleine verandering in CSS veel invloed kan hebben op de uitstraling van mijn website.
+
+Ook begrijp ik beter hoe max-width, Grid en media queries samenwerken. Door hulp te vragen en zelf verder te experimenteren, kan ik mijn ontwerp steeds beter laten aansluiten op mijn schetsen.
+
+Ik ben vooral blij dat de Laser Intro nu veel meer de uitstraling heeft van een echte DJ- en feestwereld!
+
+**By weekly geek 2 Het web en de wet**
+
+Wat zijn de belangrijkste onderwerpen?
+
+- Auteursrecht: wanneer mag je afbeeldingen, muziek en andere content van iemand anders gebruiken?
+- Digital Services Act (DSA): welke verantwoordelijkheden hebben online platforms voor illegale content en de veiligheid van gebruikers?
+- AI en betrouwbaarheid: hoe betrouwbaar zijn antwoorden van AI-chatbots en wie is verantwoordelijk voor verkeerde informatie?
+- Invloed van platforms: hoe beïnvloeden sociale media het gedrag van gebruikers?
+- Internet als mensenrecht: zou iedereen toegang moeten hebben tot het internet?
+
+Wat betekent dit voor TheKlaverGarden?
+Je kunt de onderwerpen ook koppelen aan je eigen website. Bijvoorbeeld het gebruiken van je eigen DJ-foto's, het vermelden van bronnen en het zorgvuldig omgaan met persoonsgegevens die bezoekers via je formulier invullen.
+
+![alt text](readme-images/mijngroepje.png)
+![alt text](readme-images/andergroepje.png)
+
+### Bi-Weekly Geek 2 – Het web en de wet
+
+Tijdens deze Bi-Weekly Geek hebben we in groepjes onderzocht hoe betrouwbaar informatie op het internet is en welke rol AI daarbij speelt.
+
+Onze hoofdvraag was: **Kan een machine onderscheid maken tussen informatie, propaganda en desinformatie?**
+
+Met ons groepje hebben we vijf deelvragen bedacht. Bijvoorbeeld hoe een machine informatie filtert, of AI betrouwbare bronnen kan herkennen en wie verantwoordelijk is voor de informatie die AI geeft.
+
+Daarna hebben we onze vragen uitgewisseld met een ander groepje. Zij moesten passende onderzoeksmethodes bij onze deelvragen zoeken, zoals _literatuuronderzoek, expertinterviews en comparative analysis_. Wij hebben dit ook voor een ander groepje gedaan.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat je een ingewikkelde hoofdvraag makkelijker kunt onderzoeken door deze op te splitsen in kleinere deelvragen. Ook begrijp ik beter dat verschillende onderzoeksvragen om verschillende onderzoeksmethodes vragen.
+
+Daarnaast ben ik meer gaan nadenken over hoe betrouwbaar informatie van AI eigenlijk is en waarom het belangrijk blijft om bronnen zelf te controleren.
+
+## Toegankelijkheid testen – TheKlaverGarden
