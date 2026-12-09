@@ -611,3 +611,77 @@ Ik heb geleerd dat je een ingewikkelde hoofdvraag makkelijker kunt onderzoeken d
 Daarnaast ben ik meer gaan nadenken over hoe betrouwbaar informatie van AI eigenlijk is en waarom het belangrijk blijft om bronnen zelf te controleren.
 
 ## Toegankelijkheid testen – TheKlaverGarden
+
+![alt text](readme-images/WCAG1.png)
+
+![alt text](readme-images/WCAG2.png)
+
+![alt text](readme-images/WCAG3.png)
+
+![alt text](readme-images/WCAG4.png)
+
+![alt text](readme-images/WCAG5.png)
+
+### Toegankelijkheid testen – WCAG
+
+Tijdens de toegankelijkheidstest heb ik mijn Garden gecontroleerd met de WCAG-checklist. Hierbij heb ik gekeken naar de navigatie, het toetsenbord, de kleuren, afbeeldingen en de HTML-structuur.
+
+**Wat ging goed?**
+
+Mijn website heeft al een duidelijke opbouw met headings, alt-teksten bij foto's en labels bij het formulier. Ook werkt de website met light en dark mode en zijn de meeste onderdelen met het toetsenbord bereikbaar.
+
+**Wat kan beter?**
+
+Tijdens het testen merkte ik dat de toetsenbordfocus nog niet overal duidelijk genoeg zichtbaar was. Ook konden mijn navigatielinks beter herkenbaar worden gemaakt.
+
+Verder wil ik controleren of mijn Garden op kleine schermen goed werkt, of het contrast overal voldoende is en of mijn HTML geen fouten bevat.
+
+**Welke verbeteringen ga ik maken?**
+
+Ik ga de navigatieknoppen duidelijker vormgeven, de focusrand verbeteren en ervoor zorgen dat de vinylplaten ook reageren wanneer bezoekers het toetsenbord gebruiken.
+
+Daarnaast ga ik mijn responsive CSS controleren en de website opnieuw testen.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat een website toegankelijk maken verder gaat dan alleen de juiste HTML gebruiken. Je moet ook controleren hoe iemand de website gebruikt zonder muis, met andere schermformaten of met een screenreader.
+
+Door deze test kijk ik anders naar mijn ontwerp. Ik wil de gekke en speelse uitstraling van TheKlaverGarden behouden, maar ervoor zorgen dat iedereen de website zo goed mogelijk kan gebruiken.
+
+### Responsive afbeeldingen verbeteren – WCAG
+
+Tijdens het testen van mijn Garden ontdekte ik dat de grote crowd-foto bij **03 / Feel the Energy** niet goed werd weergegeven. De foto werd afgesneden of kreeg te veel lege ruimte aan de zijkanten.
+
+**Wat heb ik aangepast?**
+
+In mijn `style.css` heb ik de volgende code aangepast:
+
+- `.crowdfoto img` – Hiermee pas ik specifiek de grote crowd-foto aan, zonder de twee kleinere foto's te veranderen.
+- `object-fit: cover;` – Zorgt ervoor dat de foto het hele kader vult.
+- `object-position: center;` – Houdt het midden van de foto in beeld.
+- `height: 600px;` – Maakt de foto op desktop hoger, zodat er meer van het feest zichtbaar is.
+- `@media (width < 45em)` – Past de hoogte op kleinere schermen aan naar `400px`.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd hoe `object-fit`, `object-position` en `height` samenwerken. Ook begrijp ik nu beter hoe ik met een media query dezelfde afbeelding op verschillende schermformaten kan aanpassen.
+
+Deze verbetering sluit aan op het practicum **Responsive Design en Media Queries**. Door verschillende instellingen uit te proberen, heb ik mijn Garden beter laten aansluiten op mijn ontwerp en de aandachtspunten uit de WCAG-test.
+
+### Idee voor video toevoegen aan me site.
+
+Ik zou graag in mijn geheimene klavertje in mijn site een video willen toevoegen, hiermee wil ik een suprise effect behalen, dat je een reward heb voor het openen van het geheime klavertje. Dit doe ik door mijn video te exporteren als MP4 bestand, op google op te zoeken hoe ik het best de video kan toevoegen aan mijn html.
+
+### Video toevoegen aan mijn Secret Garden
+
+Ik heb mijn geheime klavertje verder uitgebreid met een eigen DJ-video. Hierdoor kunnen bezoekers niet alleen lezen over mijn DJ-ervaringen, maar ook een stukje van de sfeer bekijken.
+
+De video stond eerst te groot en viel buiten het kader. Daarom heb ik in mijn CSS de selector `.geheim video` toegevoegd.
+
+Met `max-width: 280px`, `height: auto` en `margin: auto` heb ik ervoor gezorgd dat de video netjes in het midden staat en zijn oorspronkelijke verhouding behoudt.
+
+Ook heb ik `details[open]` gebruikt om het kader te veranderen wanneer iemand het klavertje opent.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd hoe ik video' s in mijn website kan zetten en verwerken. Ook heb ik geleerd hoe ik moet werken met iets dat open klapt (interactief) is

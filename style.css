@@ -98,10 +98,26 @@ main {
   width: 100%;
 }
 
+/* Responsive - onderdelen passen binnen scherm */
+
 section {
+  width: 100%;
   max-width: 1150px;
   margin: auto;
   padding: 75px 25px;
+}
+
+.intro {
+  max-width: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.intro,
+.overgrid {
+  min-width: 0;
 }
 
 h1,
@@ -139,11 +155,15 @@ img {
   border-radius: 22px;
 }
 
+/* WCAG - zichtbare toetsenbordfocus */
+
 a:focus-visible,
 button:focus-visible,
-summary:focus-visible {
-  outline: 3px solid var(--groen);
-  outline-offset: 5px;
+summary:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 4px solid var(--groen);
+  outline-offset: 4px;
 }
 
 /* KNOPPEN */
@@ -276,7 +296,10 @@ summary:focus-visible {
   background: var(--feest-groen);
 }
 
-.plaat:hover {
+/* Practicum transitions + WCAG */
+
+.plaat:hover,
+.plaat:focus-visible {
   transform: rotate(25deg) scale(1.08);
   border-color: var(--roze);
 }
@@ -358,9 +381,10 @@ summary:focus-visible {
 }
 
 .fotogrid img {
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
+  width: 95%;
+  height: auto;
+  margin: auto;
+  object-fit: contain;
   border: 4px solid var(--rand);
 }
 
@@ -432,11 +456,16 @@ article:hover {
   margin: 45px 0;
 }
 
+/* Grote crowd-foto */
+
 .crowdfoto img {
-  max-height: 620px;
+  width: 95%;
+  height: 750px;
+  margin: auto;
   object-fit: cover;
   border: 6px solid var(--roze);
   transform: rotate(-2deg);
+  object-position: center center;
 }
 
 figcaption {
@@ -496,6 +525,20 @@ summary {
 details p {
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Video in het geheime klavertje */
+
+.geheim video {
+  display: block;
+
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+
+  margin: 25px auto;
+  border: 3px solid var(--roze);
+  border-radius: 15px;
 }
 
 /* 8. FORMULIER */
@@ -718,4 +761,9 @@ body > header nav a {
 .plaat:focus-visible {
   outline: 4px solid var(--groen);
   outline-offset: 6px;
+}
+@media (width < 45em) {
+  .crowdfoto img {
+    height: 400px;
+  }
 }
