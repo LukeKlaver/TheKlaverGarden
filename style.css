@@ -1,6 +1,7 @@
-/* KLEUREN UIT HET PRACTICUM */
-
-html {
+/**************************
+* MARK: Kleuren light en dark
+**************************/
+:root {
   color-scheme: light dark;
 
   --achtergrond: light-dark(#f5effa, #15101d);
@@ -20,7 +21,12 @@ html {
 
   scroll-behavior: smooth;
 }
-
+html:has([value="light"]:checked) {
+  color-scheme: light;
+}
+html:has([value="dark"]:checked) {
+  color-scheme: dark;
+}
 * {
   box-sizing: border-box;
 }
@@ -32,9 +38,7 @@ body {
   font-family: Arial, sans-serif;
 }
 
-/* BASIS */
-
-body > header {
+BASIS body > header {
   background: var(--vlak);
   padding: 20px;
   text-align: center;
@@ -59,9 +63,9 @@ nav {
   gap: 15px;
   margin-top: 15px;
 }
-
-/* WCAG - duidelijke navigatie */
-
+/**************************
+* MARK: WCAG verbetering - duidelijke navigatie
+**************************/
 body > header nav a {
   display: inline-block;
   padding: 12px 16px;
@@ -98,7 +102,9 @@ main {
   width: 100%;
 }
 
-/* Responsive - onderdelen passen binnen scherm */
+/**************************
+* MARK: Responsive - onderdelen passen binnen scherm 
+**************************/
 
 section {
   width: 100%;
@@ -155,7 +161,9 @@ img {
   border-radius: 22px;
 }
 
-/* WCAG - zichtbare toetsenbordfocus */
+/**************************
+* MARK: WCAG verbetering - zichtbare toetsenbordfocus
+**************************/
 
 a:focus-visible,
 button:focus-visible,
@@ -166,7 +174,9 @@ textarea:focus-visible {
   outline-offset: 4px;
 }
 
-/* KNOPPEN */
+/**************************
+* MARK: KNOPPEN
+**************************/
 
 .knop {
   display: inline-block;
@@ -189,8 +199,9 @@ textarea:focus-visible {
   transform: rotate(-3deg) scale(1.05);
 }
 
-/* 1. LASER INTRO */
-
+/**************************
+* MARK: 1. LASER INTRO 
+**************************/
 .intro {
   display: grid;
   gap: 30px;
@@ -235,8 +246,9 @@ textarea:focus-visible {
   box-shadow: 15px 15px var(--feest-blauw);
 }
 
-/* 2. VINYLPLATEN */
-
+/**************************
+* MARK: 2. VINYLPLATEN 
+**************************/
 .ontdek {
   text-align: center;
 }
@@ -296,8 +308,9 @@ textarea:focus-visible {
   background: var(--feest-groen);
 }
 
-/* Practicum transitions + WCAG */
-
+/**************************
+* MARK: Practicum transitions + WCAG VERBETERING
+**************************/
 .plaat:hover,
 .plaat:focus-visible {
   transform: rotate(25deg) scale(1.08);
@@ -309,8 +322,9 @@ textarea:focus-visible {
   color: var(--blauw);
 }
 
-/* 3. DJ DECK */
-
+/**************************
+* MARK: 3. DJ DECK
+**************************/
 .deck {
   text-align: center;
   border-radius: 40px;
@@ -371,8 +385,9 @@ textarea:focus-visible {
   font-size: 45px;
 }
 
-/* FOTO'S IN EEN GRID */
-
+/**************************
+* MARK: FOTO'S IN EEN GRID
+**************************/
 .fotogrid {
   display: grid;
   grid-template-columns: 1fr;
@@ -396,8 +411,9 @@ textarea:focus-visible {
   transform: rotate(2deg);
 }
 
-/* 4. MUZIEK */
-
+/**************************
+* MARK: 4. MUZIEK
+**************************/
 .muziek {
   text-align: center;
 }
@@ -436,8 +452,9 @@ article:hover {
   transform: rotate(0deg) scale(1.03);
 }
 
-/* 5. FEESTEN */
-
+/**************************
+* MARK: Feesten
+**************************/
 .feest {
   text-align: center;
   border-radius: 40px;
@@ -456,8 +473,9 @@ article:hover {
   margin: 45px 0;
 }
 
-/* Grote crowd-foto */
-
+/**************************
+* MARK: Grote crowd-foto 
+**************************/
 .crowdfoto img {
   width: 95%;
   height: 750px;
@@ -474,8 +492,9 @@ figcaption {
   font-style: italic;
 }
 
-/* 6. OVER MIJ */
-
+/**************************
+* MARK: 6. OVER MIJ 
+**************************/
 .over {
   background: var(--vlak);
   border-radius: 40px;
@@ -495,7 +514,9 @@ figcaption {
   transform: rotate(-3deg);
 }
 
-/* 7. GEHEIME GARDEN */
+/**************************
+* MARK: 7. GEHEIME GARDEN 
+**************************/
 
 .geheim {
   text-align: center;
@@ -527,8 +548,9 @@ details p {
   margin-right: auto;
 }
 
-/* Video in het geheime klavertje */
-
+/**************************
+* MARK: Video in het geheime klavertje 
+**************************/
 .geheim video {
   display: block;
 
@@ -541,8 +563,9 @@ details p {
   border-radius: 15px;
 }
 
-/* 8. FORMULIER */
-
+/**************************
+* MARK: 8. FORMULIER 
+**************************/
 .idee {
   border-radius: 40px;
 
@@ -640,8 +663,9 @@ button:hover {
   transform: scale(1.05);
 }
 
-/* FOOTER */
-
+/**************************
+* MARK: 9. Onderkant 
+**************************/
 footer {
   padding: 60px 25px;
   text-align: center;
@@ -656,13 +680,26 @@ footer p {
   margin: 20px auto;
 }
 
-/* RESPONSIVE DESIGN */
-
+/**************************
+* MARK: RESPONSIVE DESIGN 
+**************************/
 @media (width > 45em) {
   body > header {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
+  }
+
+  body > header .logo {
+    justify-self: start;
+  }
+
+  body > header .thema {
+    justify-self: center;
+  }
+
+  body > header nav {
+    justify-self: end;
   }
 
   nav {
@@ -704,8 +741,9 @@ footer p {
   }
 }
 
-/* MINDER BEWEGING */
-
+/**************************
+* MARK: MINDER BEWEGING 
+**************************/
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -727,15 +765,19 @@ footer p {
     transform: none;
   }
 }
-/* Extra sections binnen andere sections */
 
+/**************************
+* MARK: Extra sections binnen andere sections
+**************************/
 .muziekblokken,
 .overgrid,
 .bio {
   padding: 0;
 }
 
-/* Toegankelijkheid - skiplink */
+/**************************
+* MARK: Toegankelijkheid - skiplink
+**************************/
 
 .skiplink {
   position: absolute;
@@ -751,7 +793,9 @@ footer p {
   top: 10px;
 }
 
-/* WCAG - grotere klikvlakken */
+/**************************
+* MARK: WCAG verbetering - grotere klikvlakken
+**************************/
 
 body > header nav a {
   display: inline-block;
@@ -766,4 +810,28 @@ body > header nav a {
   .crowdfoto img {
     height: 400px;
   }
+}
+/**************************
+* MARK: Light en dark mode
+**************************/
+
+.thema {
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  max-width: none;
+}
+
+.thema label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.thema input {
+  width: auto;
+  margin: 0;
+  accent-color: var(--roze);
 }

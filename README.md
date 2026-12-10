@@ -409,7 +409,7 @@ Toen ik mijn eerste website bekeek, vond ik hem nog vrij standaard. Daarom ben i
 
 Ik heb de website verbeterd met behulp van de opdrachten over **contrast, witruimte, hiërarchie en grid (opdracht 18 t/m 21)**.
 
-Ik heb grotere titels, meer ruimte tussen onderdelen, opvallendere lasers en een responsive indeling toegevoegd. Ook heb ik een light en dark mode gemaakt met `light-dark()`.
+Ik heb grotere titels, meer ruimte tussen onderdelen, opvallendere lasers en een responsive indeling toegevoegd. Ook heb ik een light en dark mode gemaakt met `light-dark()`heb dus alleen de kleuren in de css gezet.
 
 **Wat heb ik geleerd?**  
 Ik heb geleerd dat een website niet alleen mooi moet zijn, maar ook overzichtelijk. Met CSS Grid en media queries kan ik de indeling aanpassen aan verschillende schermformaten.
@@ -456,6 +456,8 @@ Ik ben vooral blij dat de ideeën uit mijn eerste schetsen nu echt terugkomen in
 
 ### Bronnen die ik heb gebruikt
 
+ik heb deze site gevonden waar je heel veel verschillende codes kan vinden. Ik heb hier niet heel veel mee gedaan maar wel een beetje afgekeken hoe dingen in elkaar zitten.
+
 - [MDN – CSS Gradients](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients) – Voor de lasers en achtergronden.
 - [MDN – Transform](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform) – Voor draaiende en bewegende onderdelen.
 - [MDN – Details](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details) – Voor het geheime klavertje.
@@ -481,6 +483,18 @@ In sprint 2 wil ik verder experimenteren met interacties, beweging en de belevin
 ![alt text](readme-images/Volkskrant.png)
 
 ![alt text](readme-images/Cookies.png)
+
+### Privacyonderzoek – Wat betekent dit voor mijn Garden?
+
+Tijdens sprint 2 heb ik gekeken hoe websites bezoekers informeren over privacy en het gebruik van gegevens. Hiervoor heb ik onder andere Paradiso en de Volkskrant bekeken.
+
+Mijn eigen Garden heeft een formulier waarmee bezoekers ideeën kunnen insturen. Hierbij worden een naam, e-mailadres en bericht via Web3Forms verstuurd.
+
+Ik wil bezoekers vooraf duidelijk vertellen welke gegevens ze invullen, waarvoor ik deze gebruik en dat ze via een extern bedrijf worden verwerkt.
+
+**Wat heb ik geleerd?**
+
+Privacy gaat niet alleen over een cookiemelding. Als ontwerper moet ik nadenken over welke gegevens ik nodig heb en hoe ik bezoekers daar eerlijk over informeer.
 
 **Formulier**
 
@@ -648,6 +662,30 @@ Ik heb geleerd dat een website toegankelijk maken verder gaat dan alleen de juis
 
 Door deze test kijk ik anders naar mijn ontwerp. Ik wil de gekke en speelse uitstraling van TheKlaverGarden behouden, maar ervoor zorgen dat iedereen de website zo goed mogelijk kan gebruiken.
 
+### Screenreader- en toetsenbordtest
+
+Naast de WCAG-checklist heb ik onderzocht hoe mijn Garden werkt zonder muis en met een screenreader.
+
+**Toetsenbord**
+
+Ik heb gecontroleerd of de navigatie, vinylplaten, het geheime klavertje en het formulier met het toetsenbord bereikbaar zijn.
+
+- Wat werkte goed: [Hij gaat van knop naar knop]
+- Wat kon beter: [hij slaat veel over]
+- Mijn verbetering: [Meerdere knoppen gemaakt]
+
+**Screenreader**
+
+Ik heb gekeken of de koppen, links en formuliervelden duidelijk worden voorgelezen.
+
+- Wat werkte goed: [ze werden in het nederlands voorgelezen en het klonk duidelijk]
+- Wat kon beter: [hij gaat nog steeds niet alles af]
+- Mijn verbetering: [Ik ga hier mee aan de slag met hulp, want kom er niet uit]
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd dat een website er toegankelijk uit kan zien, maar dat je pas tijdens het testen ontdekt hoe iemand de onderdelen daadwerkelijk gebruikt.
+
 ### Responsive afbeeldingen verbeteren – WCAG
 
 Tijdens het testen van mijn Garden ontdekte ik dat de grote crowd-foto bij **03 / Feel the Energy** niet goed werd weergegeven. De foto werd afgesneden of kreeg te veel lege ruimte aan de zijkanten.
@@ -685,3 +723,37 @@ Ook heb ik `details[open]` gebruikt om het kader te veranderen wanneer iemand he
 **Wat heb ik geleerd?**
 
 Ik heb geleerd hoe ik video' s in mijn website kan zetten en verwerken. Ook heb ik geleerd hoe ik moet werken met iets dat open klapt (interactief) is
+
+### Jaar 2 assesment canvas
+
+![alt text](readme-images/Jaar2assesmentcanvas.png)
+
+### Light en Dark Mode knop toevoegen
+
+Ik heb een light en dark mode knop toegevoegd aan TheKlaverGarden, zodat bezoekers zelf kunnen kiezen tussen een licht en donker thema.
+
+In het begin stonden de knoppen niet goed en verschoof mijn logo. Daarom heb ik de indeling van mijn header aangepast.
+
+**Wat heb ik aangepast?**
+
+Ik heb twee radiobuttons gemaakt waarmee bezoekers kunnen wisselen tussen de thema's. Met CSS veranderen de kleuren automatisch wanneer je een thema kiest.
+
+Ook heb ik CSS Grid gebruikt om de header in drie delen te verdelen. Hierdoor staat mijn logo links, de themakeuze in het midden en de navigatie rechts.
+
+**Wat heb ik geleerd?**
+
+Ik heb geleerd hoe ik met eenvoudige HTML en CSS een werkende themakeuze kan maken en onderdelen netjes kan positioneren, zonder de rest van mijn Garden te veranderen.
+
+![alt text](readme-images/BeginschermMetLightenDark.png)
+
+### HTML-validatie
+
+### Sprint 2 – Eindreflectie
+
+Tijdens sprint 2 ben ik verdergegaan met het verbeteren van TheKlaverGarden. Waar ik in sprint 1 vooral bezig was met de vormgeving en interacties, heb ik nu meer aandacht besteed aan toegankelijkheid en privacy.
+
+Ik heb onder andere mijn HTML semantischer gemaakt, de toetsenbordnavigatie verbeterd, een formulier toegevoegd en gewerkt aan een light en dark mode.
+
+Mijn grootste leerpunt is dat een mooie website niet automatisch een goede website is. Je moet ook nadenken over hoe anderen de website gebruiken en hoe je met hun gegevens omgaat.
+
+Ik ben blij met de ontwikkeling van mijn Garden, maar wil nog verder werken aan de toegankelijkheid en de kwaliteit van mijn code.
